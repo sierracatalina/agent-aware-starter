@@ -1,7 +1,7 @@
 # Agent-Aware Architecture handshake
 
 **Protocol:** AAA/0.2
-**License:** MIT Copyright (c) 2026 Sierra Catalina
+**License:** MIT (this proposal document), Copyright (c) 2026 Sierra Catalina — see [LICENSING.md](../../LICENSING.md) for repository software, schema, and fixture license boundaries.
 
 AAA defines a machine-readable handshake so agents can discover explicit intent, safety rails, and Settings destinations without scraping a DOM.
 

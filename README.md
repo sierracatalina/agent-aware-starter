@@ -85,4 +85,8 @@ The original Express demo that served `public/.well-known` lives under [referenc
 
 ## License
 
-MIT License. Copyright (c) 2026 Sierra Catalina. See [LICENSE](LICENSE).
+Copyright (c) 2026 Sierra Catalina.
+
+- **Applicable software and JSON fixtures:** dual-licensed under `MIT OR Apache-2.0` (see [LICENSE](LICENSE) and [LICENSE-APACHE](LICENSE-APACHE)).
+- **Specifications, proposals, prose, and provenance-isolated files (`reference/validate.mjs`, `reference/validate.test.mjs`, `schemas/`):** [MIT License](LICENSE) only.
+- **Exact file map, prior MIT grants, and IETF boundary:** see [LICENSING.md](LICENSING.md). IETF Internet-Draft contribution terms are separate.
