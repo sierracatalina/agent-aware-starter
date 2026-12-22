@@ -1,6 +1,7 @@
 {
   "name": "agent-aware-starter",
   "version": "1.0.0",
+  "license": "SEE LICENSE IN ../../LICENSING.md",
   "description": "Starter for Agent-Aware Architecture",
   "main": "middleware/agent-handler.js",
   "scripts": {
