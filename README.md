@@ -2,6 +2,8 @@
 
 AAA is a machine-readable handshake for agent-aware sites and Settings surfaces. Agents read a small well-known set instead of inferring intent from the DOM.
 
+For a cross-project agent entry point, see [Protocol projects: an agent entry point](PROTOCOLS-AGENT-GUIDE.md).
+
 ## Start here
 
 | Document | Role |
